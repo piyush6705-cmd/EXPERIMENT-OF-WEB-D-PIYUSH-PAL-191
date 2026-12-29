@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 10 - Advanced Navbar</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f1f5f9;
+      color: #0f172a;
+    }
+
+    .navbar {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 1rem 3%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .logo {
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: #38bdf8;
+    }
+
+    .nav-center {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-center a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 1.05rem;
+      transition: 0.3s;
+    }
+
+    .nav-center a:hover {
+      color: #38bdf8;
+    }
+
+    .nav-right {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .nav-right a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.05rem;
+      transition: 0.3s;
+    }
+
+    .nav-right a:hover {
+      color: #38bdf8;
+    }
+
+    .hamburger {
+      display: none;
+      font-size: 2rem;
+      cursor: pointer;
+    }
+
+    #menu-toggle {
+      display: none;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+      color: #0f172a;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #475569;
+    }
+
+    hr {
+      margin: 20px 20px 15px 20px;
+      border: 0;
+      border-top: 1px solid #94a3b8;
+    }
+
+    .student-details {
+      padding: 0 20px 20px 20px;
+    }
+
+    .student-details p {
+      font-size: 15px;
+      color: #000000;
+      margin: 6px 0;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        justify-content: space-between;
+      }
+
+      .hamburger {
+        display: block;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 2rem;
+      }
+
+      .nav-center {
+        display: none;
+        width: 100%;
+        background: #1e293b;
+        flex-direction: column;
+        text-align: center;
+        padding: 1rem 0;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        z-index: 9;
+        border-top: 1px solid #334155;
+      }
+
+      #menu-toggle:checked ~ .nav-center {
+        display: flex;
+        gap: 1.2rem;
+      }
+
+      .nav-right {
+        display: flex;
+        margin-left: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">UrbanCart</div>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger">&#9776;</label>
+    <nav class="nav-center">
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Collections</a>
+      <a href="#">Offers</a>
+      <a href="#">Support</a>
+    </nav>
+    <div class="nav-right">
+      <a href="#">Bag</a>
+      <a href="#">Account</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to UrbanCart!</h1>
+    <p>Explore curated tech, fashion, and everyday essentials.</p>
+  </section>
+
+ <hr>
+    <div class="student-details">
+       <p>Piyush Pal</p>
+        <p>2026B15310191</p>
+        <p>AIML-4</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Store Product Grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            padding: 20px;
+            background: #eef2f6;
+        }
+        .title {
+            text-align: center;
+            margin-bottom: 24px;
+            font-size: 26px;
+            color: #000000;
+        }
+        .grid-container {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(4, 1fr);
+        }
+        @media (max-width: 1024px) {
+            .grid-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        .product-card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .product-card img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+        }
+        .product-card h2 {
+            font-size: 18px;
+            margin-bottom: 6px;
+            color: #0f172a;
+        }
+        .product-card p {
+            font-size: 14px;
+            margin-bottom: 10px;
+            color: #475569;
+        }
+        .price {
+            font-weight: bold;
+            font-size: 16px;
+            color: #2563eb;
+        }
+        hr {
+            margin: 30px 0 15px 0;
+            border: 0;
+            border-top: 1px solid #94a3b8;
+        }
+        .student-details p {
+            font-size: 15px;
+            color: #000000;
+            margin: 6px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="title">Featured Gadgets Grid</h1>
+    <div class="grid-container">
+        <div class="product-card">
+            <img src="https://placehold.co/80x80/2563eb/ffffff?text=Watch" alt="Smart Watch">
+            <h2>Smart Fitness Watch</h2>
+            <p>Heart-rate monitor with AMOLED display.</p>
+            <span class="price">₹1,499</span>
+        </div>
+        <div class="product-card">
+            <img src="https://placehold.co/80x80/0d9488/ffffff?text=Earbuds" alt="Wireless Earbuds">
+            <h2>Wireless Earbuds</h2>
+            <p>Active noise cancellation and 30h battery.</p>
+            <span class="price">₹1,199</span>
+        </div>
+        <div class="product-card">
+            <img src="https://placehold.co/80x80/4f46e5/ffffff?text=Stand" alt="Laptop Stand">
+            <h2>Aluminum Laptop Stand</h2>
+            <p>Ergonomic foldable design for desk setup.</p>
+            <span class="price">₹899</span>
+        </div>
+        <div class="product-card">
+            <img src="https://placehold.co/80x80/db2777/ffffff?text=Mouse" alt="Wireless Mouse">
+            <h2>Ergonomic Wireless Mouse</h2>
+            <p>Silent clicks with adjustable DPI control.</p>
+            <span class="price">₹649</span>
+        </div>
+    </div>
+    <hr>
+    <div class="student-details">
+       <p>Piyush Pal</p>
+        <p>2026B15310191</p>
+        <p>AIML-4</p>
+    </div>
+</body>
+</html>

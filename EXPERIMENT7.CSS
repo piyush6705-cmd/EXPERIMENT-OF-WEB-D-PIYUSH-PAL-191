@@ -1,0 +1,66 @@
+
+header {
+  background-color: #c8cfd8;
+  text-align: center;
+  padding: 15px;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+header span {
+  color: red;
+}
+.inline-block-menu ul,
+.float-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.inline-block-menu ul li {
+  display: inline-block;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.inline-block-menu ul li a {
+  display: inline-block;
+  background-color: #9ec5e6;
+  color: #1f3b70;
+  text-decoration: none;
+  padding: 8px 14px;
+  border: 1px solid #7aa6cc;
+}
+.float-menu ul li {
+  float: left;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.float-menu ul li a {
+  display: block;
+  background-color: #8fd19e;
+  color: #1d4e2a;
+  text-decoration: none;
+  padding: 8px 14px;
+  border: 1px solid #6ab87c;
+}
+.clear {
+  clear: both;
+}
+.inline-block-menu ul li a:hover {
+  background-color: #84b4de;
+}
+
+.float-menu ul li a:hover {
+  background-color: #74c486;
+}
+
+/* Student details styling */
+.student-details {
+  margin-top: 10px;
+  padding: 5px;
+}
+
+.student-details p {
+  margin: 4px 0;
+}

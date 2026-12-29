@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile Cards</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+      margin: 20px;
+    }
+
+    .container {
+      width: 95%;
+      margin: 20px auto;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 25px;
+      border: 2px solid #1e293b;
+      border-radius: 12px;
+      background: #e2e8f0;
+    }
+
+    .card {
+      width: 250px;
+      text-align: center;
+      padding: 25px;
+      background: rgb(255, 255, 255);
+      border-radius: 12px;
+      box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.12);
+    }
+
+    .circle {
+      height: 80px;
+      width: 80px;
+      background: #2563eb;
+      border-radius: 50%;
+      margin: 0 auto 15px auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    h3 {
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+
+    p {
+      margin: 4px 0;
+      font-size: 14px;
+      color: #334155;
+    }
+
+    hr {
+      margin: 25px 0 15px 0;
+      border: 0;
+      border-top: 1px solid #94a3b8;
+    }
+
+    .student-details p {
+      font-size: 15px;
+      color: #000000;
+      margin: 6px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="card">
+      <div class="circle">AT</div>
+      <h3>Piyush Pal</h3>
+      <p>B.Tech - AIML</p>
+      <p>Roll No: 2026B15310191</p>
+      <p>1st Year</p>
+    </div>
+    <div class="card">
+      <div class="circle">PS</div>
+      <h3>Priya</h3>
+      <p>B.Tech - CSE</p>
+      <p>1st Year</p>
+    </div>
+    <div class="card">
+      <div class="circle">RV</div>
+      <h3>Rohan Verma</h3>
+      <p>B.Tech - DS</p>
+      <!-- Line 98 was missing between screenshots (likely: <p>Roll No: ...</p>) -->
+      <p>1st Year</p>
+    </div>
+  </div>
+  <hr>
+  <div class="student-details">
+   <p>Piyush Pal</p>
+        <p>2026B15310191</p>
+        <p>AIML-4</p>
+  </div>
+</body>
+</html>

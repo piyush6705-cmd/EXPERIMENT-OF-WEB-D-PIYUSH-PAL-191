@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOSTEL ROOM BOOKING FORM</title>
+</head>
+<body bgcolor="lightblue">
+    <style>
+  form { display: grid; grid-template-columns: 130px 200px; gap: 10px; justify-content: center; }
+</style>
+    <h2 align="center">HOTEL ROOM BOOKING FORM</h2>
+    <form align="center">
+        <label for="name">FULL Name:</label>
+        <input type="text" id="name" name="name" required>      
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>      
+        <label for ="phone number">Phone number</label>
+        <input type ="Phone number" id="Phone number" name="Phone number" required>      
+        <label for="checkin">Check-in date:</label>
+        <input type="date" id="checkin" name="checkin">     
+        <label for="Checkout">Check-out-date</label>
+        <input type="date" id="Checkout" name="checkout">
+        <label for="roomtype">ROOM TYPE</label>
+        <select id="roomtype" name="ROOM TYPE">
+            <option value="select room type">Select room type</option>
+            <option value="single">Single</option>
+            <option value="Double">Double</option>
+            <option value="Triple">Triple</option>
+        </select>
+        <label for="request">Special request</label>
+        <textarea input="request" name="request"></textarea>
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </form>
+    <hr>
+    <div class="student-details">
+        <p>Piyush Pal</p>
+        <p>2026B15310191</p>
+        <p>AIML-4</p>
+    </div>
+</body>
+</html>
