@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice &amp; Craft | Restaurant Menu</title>
+    <!-- Linking the external CSS file -->
+    <link rel="stylesheet" href="pa2.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="site-header">
+        <h1>HAYSHIP RESTURENT</h1>
+        <p class="tagline">Fresh ingredients, bold flavors, served hot every day.</p>
+        <div class="cart-badge">
+            🛒 Cart Items: <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <!-- Main Menu Container -->
+    <main class="menu-container">
+        <h2 class="section-heading">Our Signature Menu</h2>
+
+        <!-- Grid Layout for Food Items -->
+        <div class="menu-grid">
+
+            <!-- Item 1 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&h=400&fit=crop" alt="Butter Chicken" class="food-image">
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="food-name">Butter Chicken</h3>
+                        <span class="food-rating">⭐ 4.9</span>
+                    </div>
+                    <p class="food-description">Tender chicken simmered in a rich, creamy tomato and butter gravy with aromatic spices.</p>
+                    <div class="card-footer">
+                        <span class="food-price">₹349</span>
+                        <button class="add-to-cart-btn" onclick="addToCart('Butter Chicken')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600&h=400&fit=crop" alt="Margherita Pizza" class="food-image">
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="food-name">Margherita Pizza</h3>
+                        <span class="food-rating">⭐ 4.7</span>
+                    </div>
+                    <p class="food-description">Wood-fired thin crust topped with tangy San Marzano tomato sauce, fresh mozzarella, and basil.</p>
+                    <div class="card-footer">
+                        <span class="food-price">₹299</span>
+                        <button class="add-to-cart-btn" onclick="addToCart('Margherita Pizza')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=400&fit=crop" alt="Crispy Smash Burger" class="food-image">
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="food-name">Classic Cheese Burger</h3>
+                        <span class="food-rating">⭐ 4.6</span>
+                    </div>
+                    <p class="food-description">Juicy grilled patty layered with melted cheddar, crisp lettuce, tomatoes, and house sauce.</p>
+                    <div class="card-footer">
+                        <span class="food-price">₹219</span>
+                        <button class="add-to-cart-btn" onclick="addToCart('Classic Cheese Burger')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&h=400&fit=crop" alt="Paneer Tikka" class="food-image">
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="food-name">Smoky Paneer Tikka</h3>
+                        <span class="food-rating">⭐ 4.8</span>
+                    </div>
+                    <p class="food-description">Char-grilled cottage cheese cubes marinated in spiced yogurt, served with mint chutney.</p>
+                    <div class="card-footer">
+                        <span class="food-price">₹279</span>
+                        <button class="add-to-cart-btn" onclick="addToCart('Smoky Paneer Tikka')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&h=400&fit=crop" alt="Creamy Alfredo Pasta" class="food-image">
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="food-name">Creamy Alfredo Pasta</h3>
+                        <span class="food-rating">⭐ 4.5</span>
+                    </div>
+                    <p class="food-description">Penne pasta tossed in velvety garlic parmesan cream sauce with herbs and black pepper.</p>
+                    <div class="card-footer">
+                        <span class="food-price">₹269</span>
+                        <button class="add-to-cart-btn" onclick="addToCart('Creamy Alfredo Pasta')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&h=400&fit=crop" alt="Choco Lava Cake" class="food-image">
+                <div class="card-content">
+                    <div class="card-header">
+                        <h3 class="food-name">Choco Lava Cake</h3>
+                        <span class="food-rating">⭐ 4.9</span>
+                    </div>
+                    <p class="food-description">Warm dark chocolate sponge cake with a rich, molten chocolate center dusted with sugar.</p>
+                    <div class="card-footer">
+                        <span class="food-price">₹149</span>
+                        <button class="add-to-cart-btn" onclick="addToCart('Choco Lava Cake')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Spice &amp; Craft Bistro. All rights reserved.</p>
+    </footer>
+
+    <!-- Simple JavaScript for Add to Cart counter -->
+    <script>
+        let count = 0;
+        function addToCart(itemName) {
+            count++;
+            document.getElementById('cart-count').textContent = count;
+            alert(itemName + " has been added to your cart!");
+        }
+    </script>
+<p>
+        <b>Name:</b> Piyush Pal<br>
+        <b>Admission number:</b> 2026B15310191<br>
+        <b>Branch/Section:</b> CSE AIML / 4
+    </p>
+</body>
+</html>
